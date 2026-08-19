@@ -69,5 +69,5 @@ def inspect_csv(filepath):
     return df
 
 # Usage:
-# df = inspect_csv("my_data.csv")
+df = inspect_csv("my_data.csv")
 
